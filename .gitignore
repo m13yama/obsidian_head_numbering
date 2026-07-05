@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+main.js
+*.map
+*.tsbuildinfo
+
+# Test output
+coverage/
+.vitest/
+
+# Local Obsidian state
+data.json
+.obsidian/
+.trash/
+
+# Editor files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

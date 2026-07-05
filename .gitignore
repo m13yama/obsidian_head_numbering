@@ -1,0 +1,22 @@
+node_modules/
+dist/
+
+# Local Obsidian plugin settings
+data.json
+
+# Build and test output
+*.map
+*.tsbuildinfo
+coverage/
+.vitest/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment and OS files
+.env
+.env.*
+.DS_Store

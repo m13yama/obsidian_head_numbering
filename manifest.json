@@ -1,0 +1,11 @@
+{
+  "id": "heading-number-writer",
+  "name": "Heading Number Writer",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Writes generated section numbers directly into Markdown headings on demand.",
+  "author": "Local",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
+
